@@ -1,5 +1,5 @@
 @import "tailwindcss";
 
 body {
-  @apply bg-black text-white antialiased
+  @apply bg-black w-screen h-screen text-white antialiased
 }
